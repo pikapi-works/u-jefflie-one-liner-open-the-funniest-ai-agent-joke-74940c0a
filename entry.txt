@@ -1,0 +1,1 @@
+I asked my AI agent to book a flight; it researched 400 options, wrote a 12-page report, apologized to the airline, and then asked me which airport I live in.
